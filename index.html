@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ede7dc">
+  <title>数智插画课作品集｜小组作业汇报</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-library" aria-hidden="true">
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24">
+      <path d="m15 18-6-6 6-6"></path>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+      <path d="m9 18 6-6-6-6"></path>
+    </symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7"></path>
+      <path d="M7 7h10v10"></path>
+    </symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24">
+      <path d="M8 3H5a2 2 0 0 0-2 2v3"></path>
+      <path d="M16 3h3a2 2 0 0 1 2 2v3"></path>
+      <path d="M8 21H5a2 2 0 0 1-2-2v-3"></path>
+      <path d="M16 21h3a2 2 0 0 0 2-2v-3"></path>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M18 6 6 18"></path>
+      <path d="m6 6 12 12"></path>
+    </symbol>
+  </svg>
+
+  <div class="topbar" aria-hidden="false">
+    <button class="brand" type="button" data-go="0" aria-label="返回封面">
+      <span class="brand-main">数智插画课</span>
+      <span class="brand-sub">作品集</span>
+    </button>
+    <p class="topbar-context" aria-live="polite">
+      <span id="chapter-context">小组作业汇报</span>
+      <span class="context-index" id="context-index">00</span>
+    </p>
+  </div>
+
+  <main class="deck" id="deck">
+    <section class="slide cover is-active" data-title="封面" data-context="小组作业汇报" aria-label="封面">
+      <div class="cover-copy">
+        <p class="cover-meta">课程作品 · 2026</p>
+        <h1>
+          <span>数智插画课</span>
+          <span class="cover-title-second">作品集</span>
+        </h1>
+        <p class="cover-subtitle">小组作业汇报</p>
+        <p class="cover-note">我们把课堂里的练习，整理成一条可以观看的路径。</p>
+      </div>
+      <figure class="cover-visual">
+        <img src="assets/images/ocean-wide.jpg" alt="深海中漂浮的幻想生物">
+        <figcaption>诗歌、海洋、旧时光与纹样，在这里相遇。</figcaption>
+      </figure>
+      <div class="cover-words" aria-hidden="true">
+        <span>诗</span>
+        <span>海</span>
+        <span>纹</span>
+        <span>光</span>
+      </div>
+      <p class="cover-foot">数智插画课 / 小组作业汇报</p>
+    </section>
+
+    <section class="slide toc" data-title="目录" data-context="目录" aria-label="目录">
+      <div class="slide-frame toc-frame">
+        <header class="toc-heading" data-reveal>
+          <p class="section-label">全书目录</p>
+          <h2>目录</h2>
+          <p>从文字出发，经过风格、影像，最后落到可以重复生长的图形。</p>
+        </header>
+
+        <div class="toc-layout">
+          <div class="toc-list">
+            <button class="toc-row" type="button" data-go="2" data-reveal>
+              <span class="toc-number">01</span>
+              <span class="toc-copy">
+                <strong>起笔</strong>
+                <span>让诗句与想象先有形状</span>
+                <small>诗歌插画 / 海洋幻想</small>
+              </span>
+              <span class="toc-thumb"><img src="assets/images/poem-landscape.jpg" alt=""></span>
+              <svg class="toc-arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </button>
+
+            <button class="toc-row" type="button" data-go="5" data-reveal>
+              <span class="toc-number">02</span>
+              <span class="toc-copy">
+                <strong>借笔</strong>
+                <span>把风格当作一种可选择的语言</span>
+                <small>旧日光影 / 刀刻语言</small>
+              </span>
+              <span class="toc-thumb"><img src="assets/images/century-b.jpg" alt=""></span>
+              <svg class="toc-arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </button>
+
+            <button class="toc-row" type="button" data-go="8" data-reveal>
+              <span class="toc-number">03</span>
+              <span class="toc-copy">
+                <strong>入画</strong>
+                <span>让画面开始拥有时间</span>
+                <small>艺术短片 / 影像剪辑 / 声音设计</small>
+              </span>
+              <span class="toc-thumb"><img src="assets/posters/ocean-film.jpg" alt=""></span>
+              <svg class="toc-arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </button>
+
+            <button class="toc-row" type="button" data-go="12" data-reveal>
+              <span class="toc-number">04</span>
+              <span class="toc-copy">
+                <strong>成纹</strong>
+                <span>从文化符号走向视觉秩序</span>
+                <small>传统色彩 / 图形秩序</small>
+              </span>
+              <span class="toc-thumb"><img src="assets/images/pattern-03.jpg" alt=""></span>
+              <svg class="toc-arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </button>
+          </div>
+
+          <figure class="toc-feature" data-reveal>
+            <img src="assets/images/culture-02.jpg" alt="中国传统色彩意象插画">
+            <figcaption>
+              <span>贯穿整组作品的线索</span>
+              <strong>每一次生成之后，继续做选择。</strong>
+            </figcaption>
+          </figure>
+        </div>
+        <footer class="slide-foot">
+          <span>数智插画课作品集</span>
+          <span>02 / 16</span>
+        </footer>
+      </div>
+    </section>
+
+    <section class="slide chapter chapter-ink" data-title="起笔" data-context="起笔" aria-label="第一章 起笔">
+      <div class="chapter-copy">
+        <p class="chapter-overline" data-reveal>第一章</p>
+        <h2 data-reveal>起笔</h2>
+        <p class="chapter-lead" data-reveal>先把脑海里的句子，变成可以看见的东西。</p>
+        <p class="chapter-note" data-reveal>从诗句到海面，练习把想象落成构图，也练习在海量结果里认出真正想要的那一张。</p>
+      </div>
+      <figure class="chapter-image" data-reveal>
+        <img src="assets/images/poem-landscape.jpg" alt="由诗句生成的插画场景">
+        <figcaption>诗歌插画 / 想象的第一次落地</figcaption>
+      </figure>
+      <span class="chapter-big-number" aria-hidden="true">01</span>
+      <footer class="slide-foot slide-foot-light">
+        <span>第一章 / 起笔</span>
+        <span>03 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide poem" data-title="诗句成为图像的入口" data-context="起笔 / 诗歌插画" aria-label="诗歌插画">
+      <div class="slide-frame poem-frame">
+        <div class="poem-copy">
+          <p class="section-label" data-reveal>诗歌插画</p>
+          <h2 data-reveal>一句诗，<br>先落成一处景</h2>
+          <p class="lead-copy" data-reveal>这一次没有先画草稿，而是让诗句先提供气息：一个动作、一处景、一种没有说完的情绪。生成结果并不等于答案，真正的步骤是在许多画面里，认出哪一张更接近心里的句子。</p>
+          <blockquote data-reveal>想到什么，不必马上说清。<br>先让画面替诗句停一会儿。</blockquote>
+          <p class="small-note" data-reveal>从提示词到选图，最后留下的是一种语气，而不是一张标准答案。</p>
+        </div>
+        <div class="poem-gallery">
+          <figure class="poem-landscape" data-reveal>
+            <img src="assets/images/poem-landscape.jpg" alt="诗句引发的开阔场景">
+            <figcaption>诗歌带来的第一个场景</figcaption>
+          </figure>
+          <figure class="poem-portrait" data-reveal>
+            <img src="assets/images/poem-portrait.jpg" alt="诗句生成的竖幅人物场景">
+            <figcaption>画面里的余韵</figcaption>
+          </figure>
+        </div>
+        <footer class="slide-foot">
+          <span>诗歌生成 / 视觉转化</span>
+          <span>04 / 16</span>
+        </footer>
+      </div>
+    </section>
+
+    <section class="slide ocean" data-title="海的第二层" data-context="起笔 / 海洋幻想" aria-label="神奇海洋里的生物">
+      <div class="ocean-copy">
+        <p class="section-label" data-reveal>插画与诗句</p>
+        <h2 data-reveal>海不必真实，<br>但要有自己的呼吸</h2>
+        <div class="ocean-poem" data-reveal>
+          <p>潮水退去以后，<br>陌生的生物还留在画面里。</p>
+          <p>它们没有名字，<br>却让海有了继续想象的理由。</p>
+        </div>
+        <p class="small-note" data-reveal>生物的形态取自现实里的细微结构，又故意偏离常识，让海保存一层未被命名的世界。</p>
+      </div>
+      <div class="ocean-gallery">
+        <figure class="ocean-wide" data-reveal>
+          <img src="assets/images/ocean-wide.jpg" alt="宽幅海洋生物插画">
+          <figcaption>海面的另一侧</figcaption>
+        </figure>
+        <figure class="ocean-deep" data-reveal>
+          <img src="assets/images/ocean-deep.jpg" alt="深海生物插画">
+          <figcaption>未被命名的生物</figcaption>
+        </figure>
+      </div>
+      <footer class="slide-foot slide-foot-light">
+          <span>海洋幻想 / 图像与诗</span>
+        <span>05 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide chapter chapter-century" data-title="借笔" data-context="借笔" aria-label="第二章 借笔">
+      <figure class="chapter-image chapter-century-image" data-reveal>
+        <img src="assets/images/century-b.jpg" alt="十九世纪风格插画">
+        <figcaption>风格练习 / 光线、衣褶与叙事</figcaption>
+      </figure>
+      <div class="chapter-copy chapter-copy-paper">
+        <p class="chapter-overline" data-reveal>第二章</p>
+        <h2 data-reveal>借笔</h2>
+        <p class="chapter-lead" data-reveal>借来一种旧语言，用来讲今天仍然想讲的事。</p>
+        <p class="chapter-note" data-reveal>复古不是套一层颜色，版画也不是把画面做粗。我们重新学习细节如何组织，黑白如何互相让路。</p>
+      </div>
+      <span class="chapter-big-number" aria-hidden="true">02</span>
+      <footer class="slide-foot">
+        <span>第二章 / 借笔</span>
+        <span>06 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide century" data-title="旧日叙事" data-context="借笔 / 旧日光影" aria-label="旧日风格插画">
+      <div class="century-copy">
+        <p class="section-label" data-reveal>十九世纪插画语言</p>
+        <h2 data-reveal>把今天的念头，<br>交给一百多年前的目光</h2>
+        <p class="lead-copy" data-reveal>叙事的重量来自细节，也来自光。人物、衣褶和环境先说话，再决定画面把注意力停在哪里。复古真正有用的地方，是它逼着我们重新思考画面如何讲述。</p>
+        <p class="century-mark" data-reveal>旧日光影<br>当代想象</p>
+      </div>
+      <figure class="century-piece century-piece-a" data-reveal>
+        <img src="assets/images/century-a.jpg" alt="十九世纪绘画风格的竖幅插画">
+        <figcaption>人物与场景练习</figcaption>
+      </figure>
+      <figure class="century-piece century-piece-b" data-reveal>
+        <img src="assets/images/century-b.jpg" alt="十九世纪绘画风格的叙事插画">
+        <figcaption>用旧风格重述新的故事</figcaption>
+      </figure>
+      <footer class="slide-foot">
+          <span>旧日叙事 / 风格重写</span>
+        <span>07 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide print" data-title="刻痕与留白" data-context="借笔 / 版画语言" aria-label="版画风格设计">
+      <div class="print-copy">
+        <p class="section-label" data-reveal>版画语言</p>
+        <h2 data-reveal>让刻痕，<br>留下手的温度</h2>
+        <p class="lead-copy" data-reveal>版画的魅力不在于“像刻出来”，而在于黑与白如何互相让路。生成只是起点，我们继续比较线条的疏密、色块的重量，以及一块留白能不能托住整个画面。</p>
+        <p class="print-note" data-reveal>粗粝不是目的，控制才是。</p>
+      </div>
+      <div class="print-gallery">
+        <figure data-reveal>
+          <img src="assets/images/print-a.jpg" alt="版画风格竖幅作品">
+          <figcaption>刀痕 / 01</figcaption>
+        </figure>
+        <figure data-reveal>
+          <img src="assets/images/print-b.jpg" alt="版画风格人物作品">
+          <figcaption>刀痕 / 02</figcaption>
+        </figure>
+      </div>
+      <span class="print-watermark" aria-hidden="true">刻</span>
+      <footer class="slide-foot slide-foot-light">
+        <span>版画语言与黑白关系</span>
+        <span>08 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide chapter chapter-film" data-title="入画" data-context="入画" aria-label="第三章 入画">
+      <div class="chapter-film-bg" aria-hidden="true">
+        <img src="assets/posters/ocean-film.jpg" alt="">
+      </div>
+      <div class="chapter-copy">
+        <p class="chapter-overline" data-reveal>第三章</p>
+        <h2 data-reveal>入画</h2>
+        <p class="chapter-lead" data-reveal>画面开始运动，声音也开始参与叙事。</p>
+        <p class="chapter-note" data-reveal>从一张静帧走向镜头、剪辑与音乐。时间加入之后，原来成立的构图还要面对另一个问题：它能否持续被观看。</p>
+      </div>
+      <span class="chapter-big-number" aria-hidden="true">03</span>
+      <footer class="slide-foot slide-foot-light">
+        <span>第三章 / 入画</span>
+        <span>09 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide film" data-title="海面有了时间" data-context="入画 / 艺术短片" aria-label="海洋艺术短片">
+      <div class="slide-frame film-frame">
+        <header class="film-heading">
+          <div>
+            <p class="section-label" data-reveal>艺术短片</p>
+            <h2 data-reveal>海面开始有了时间</h2>
+          </div>
+          <p class="lead-copy" data-reveal>横向的段落负责叙事，竖幅的片段保留现场的呼吸。我们先在静帧里选择画面，再让镜头、声音与剪辑建立节奏。</p>
+        </header>
+        <div class="film-media">
+          <figure class="film-main" data-reveal>
+            <video controls playsinline preload="metadata" poster="assets/posters/ocean-film.jpg" aria-label="海洋艺术短片">
+              <source src="assets/videos/ocean-film.mp4" type="video/mp4">
+            </video>
+            <figcaption><span>海洋艺术短片</span><span>00:10</span></figcaption>
+          </figure>
+          <figure class="film-vertical" data-reveal>
+            <video controls playsinline preload="metadata" poster="assets/posters/ocean-raw.jpg" aria-label="海洋短片竖幅原始素材">
+              <source src="assets/videos/ocean-raw-web.mp4" type="video/mp4">
+            </video>
+            <figcaption><span>竖幅影像练习</span><span>00:16</span></figcaption>
+          </figure>
+        </div>
+        <footer class="slide-foot slide-foot-light">
+          <span>海洋影像 / 镜头与呼吸</span>
+          <span>10 / 16</span>
+        </footer>
+      </div>
+    </section>
+
+    <section class="slide edit" data-title="影像与音乐" data-context="入画 / 剪辑与音乐" aria-label="作品视频剪辑与AI音乐">
+      <div class="edit-copy">
+        <p class="section-label" data-reveal>影像剪辑与音乐</p>
+        <h2 data-reveal>一支短片，<br>也是一段节奏</h2>
+        <p class="lead-copy" data-reveal>剪掉什么，比加上什么更重要。画面先确定观看的方向，音乐再决定情绪何时抵达。我们不断回看同一段动作，找到它真正需要停留的长度。</p>
+        <p class="edit-quote" data-reveal>镜头决定看什么，<br>音乐决定什么时候心跳快一点。</p>
+        <p class="time-display" data-reveal><strong>00:50</strong><span>影像 / 音乐 / 节奏</span></p>
+      </div>
+      <figure class="edit-media" data-reveal>
+        <video controls playsinline preload="metadata" poster="assets/posters/edit-music.jpg" aria-label="作品视频剪辑与AI音乐短片">
+          <source src="assets/videos/edit-music.mp4" type="video/mp4">
+        </video>
+        <figcaption>成片片段 / 点击播放</figcaption>
+      </figure>
+      <footer class="slide-foot slide-foot-light">
+          <span>影像与声音 / 节奏实验</span>
+        <span>11 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide sound" data-title="声音的曲线" data-context="入画 / 声音设计" aria-label="课堂音乐设计">
+      <div class="sound-copy">
+        <p class="section-label" data-reveal>声音与时间</p>
+        <h2 data-reveal>给时间，<br>配一条声音的曲线</h2>
+        <p class="lead-copy" data-reveal>这段两分钟的声音练习，不急着讲一个故事。它先处理层次：什么出现，什么退后，哪里可以安静一会儿。音乐也在构图，只不过它占用的是时间。</p>
+        <div class="sound-count" data-reveal>
+          <strong>02:00</strong>
+          <span>从第一声，到最后一次呼吸</span>
+        </div>
+      </div>
+      <figure class="sound-media" data-reveal>
+        <video controls playsinline preload="metadata" poster="assets/posters/sound-study.jpg" aria-label="课堂音乐设计视频">
+          <source src="assets/videos/sound-study.mp4" type="video/mp4">
+        </video>
+        <figcaption>音乐设计习作 / 02:00</figcaption>
+      </figure>
+      <footer class="slide-foot">
+          <span>声音习作 / 时间的层次</span>
+        <span>12 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide chapter chapter-pattern" data-title="成纹" data-context="成纹" aria-label="第四章 成纹">
+      <div class="chapter-copy">
+        <p class="chapter-overline" data-reveal>第四章</p>
+        <h2 data-reveal>成纹</h2>
+        <p class="chapter-lead" data-reveal>当一种形象可以被重复，它才开始接近一套视觉语言。</p>
+        <p class="chapter-note" data-reveal>文化不是装饰素材，纹样也不是单个元素。最后一章去看颜色从哪里来，图形如何生长，以及重复之后仍然耐看的秩序。</p>
+      </div>
+      <div class="chapter-pattern-gallery" aria-hidden="true">
+        <img src="assets/images/culture-03.jpg" alt="">
+        <img src="assets/images/pattern-02.jpg" alt="">
+        <img src="assets/images/pattern-04.jpg" alt="">
+      </div>
+      <span class="chapter-big-number" aria-hidden="true">04</span>
+      <footer class="slide-foot">
+        <span>第四章 / 成纹</span>
+        <span>13 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide culture" data-title="大海中的宝藏" data-context="成纹 / 中国传统色彩" aria-label="中国文化符号插画">
+      <div class="culture-copy">
+        <p class="section-label" data-reveal>中国传统色彩意象</p>
+        <h2 data-reveal>大海中的<br>宝藏</h2>
+        <p class="culture-series" data-reveal>中国传统色彩意象系列</p>
+        <p class="lead-copy" data-reveal>传统元素不是可复制的花纹。我们让颜色先说明来处：石青、绯红、赭石与留白，在人物和器物之间重新建立关系。五张画面共享一个色彩世界，也保留各自的情绪出口。</p>
+        <p class="small-note" data-reveal>从典故里取色，再从当下重新组织。</p>
+      </div>
+      <div class="culture-gallery">
+        <figure class="culture-main" data-reveal>
+          <img src="assets/images/culture-02.jpg" alt="中国传统色彩意象系列主画面">
+          <figcaption>色彩意象 / 主画面</figcaption>
+        </figure>
+        <div class="culture-sequence">
+          <figure data-reveal><img src="assets/images/culture-01.jpg" alt="中国传统色彩意象系列人物画面"></figure>
+          <figure data-reveal><img src="assets/images/culture-03.jpg" alt="中国传统色彩意象系列场景画面"></figure>
+          <figure data-reveal><img src="assets/images/culture-04.jpg" alt="中国传统色彩意象系列器物画面"></figure>
+          <figure data-reveal><img src="assets/images/culture-05.jpg" alt="中国传统色彩意象系列远景画面"></figure>
+        </div>
+      </div>
+      <footer class="slide-foot">
+        <span>文化符号 / 传统色彩意象</span>
+        <span>14 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide patterns" data-title="重复之后" data-context="成纹 / 纹样设计" aria-label="纹样设计">
+      <div class="patterns-copy">
+        <p class="section-label" data-reveal>纹样设计</p>
+        <h2 data-reveal>让一朵花，<br>长成一套秩序</h2>
+        <p class="lead-copy" data-reveal>纹样的难处不在单个元素，而在重复之后仍然耐看。我们从母题、间距、方向与色彩中寻找关系，让每一次复制都保持节奏。版面上的疏密，也开始像笔触一样参与表达。</p>
+        <div class="pattern-words" data-reveal>
+          <span>母题</span>
+          <span>节奏</span>
+          <span>疏密</span>
+        </div>
+      </div>
+      <div class="pattern-grid" role="group" aria-label="五件纹样设计作品">
+        <figure class="pattern-one" data-reveal><img src="assets/images/pattern-01.jpg" alt="纹样设计作品一"></figure>
+        <figure class="pattern-two" data-reveal><img src="assets/images/pattern-02.jpg" alt="纹样设计作品二"></figure>
+        <figure class="pattern-three" data-reveal><img src="assets/images/pattern-03.jpg" alt="纹样设计作品三"></figure>
+        <figure class="pattern-four" data-reveal><img src="assets/images/pattern-04.jpg" alt="纹样设计作品四"></figure>
+        <figure class="pattern-five" data-reveal><img src="assets/images/pattern-05.jpg" alt="纹样设计作品五"></figure>
+      </div>
+      <footer class="slide-foot">
+        <span>纹样研究 / 重复与秩序</span>
+        <span>15 / 16</span>
+      </footer>
+    </section>
+
+    <section class="slide closing" data-title="回望" data-context="回望与总结" aria-label="汇报总结">
+      <div class="closing-copy">
+        <p class="section-label" data-reveal>回望</p>
+        <h2 data-reveal>从生成一张图，<br>到判断一张图<br>为什么成立。</h2>
+        <p class="lead-copy" data-reveal>从一句诗、一个生物、一种旧风格，到一段影像和一组纹样，真正被反复练习的是判断：看什么、留什么，让什么先说话。</p>
+        <p class="closing-end" data-reveal>作品集到这里，练习还在继续。</p>
+      </div>
+      <figure class="closing-visual" data-reveal>
+        <img src="assets/images/pattern-05.jpg" alt="最终纹样作品">
+        <figcaption>数智插画课 / 小组作业汇报</figcaption>
+      </figure>
+      <div class="closing-credit">
+        <span>课程作品集</span>
+        <span>2026</span>
+      </div>
+      <footer class="slide-foot slide-foot-light">
+        <span>数智插画课作品集</span>
+        <span>16 / 16</span>
+      </footer>
+    </section>
+  </main>
+
+  <nav class="deck-controls" aria-label="翻页">
+    <button class="control-button" id="prev-slide" type="button" aria-label="上一页" title="上一页">
+      <svg aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+    </button>
+    <div class="page-counter" aria-live="polite">
+      <span id="current-page">01</span>
+      <span>/</span>
+      <span>16</span>
+    </div>
+    <button class="control-button" id="next-slide" type="button" aria-label="下一页" title="下一页">
+      <svg aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+    </button>
+    <button class="control-button" id="toggle-fullscreen" type="button" aria-label="全屏演示" title="全屏演示">
+      <svg aria-hidden="true"><use href="#icon-expand"></use></svg>
+    </button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
